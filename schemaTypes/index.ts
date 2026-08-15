@@ -1,1 +1,3 @@
-export const schemaTypes = []
+import { imageType } from "./imageType"
+
+export const schemaTypes = [imageType]
